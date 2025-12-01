@@ -1,0 +1,9 @@
+{
+  "service": "payment-api",
+  "authn": "none",
+  "rate_limits": false,
+  "dependencies": ["db", "cache", "email-service", "analytics", "search", "recommendations"],
+  "alarms": [],
+  "data_classification": "confidential",
+  "has_waf": false
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "time": "2025-12-01T10:02:00Z",
+    "event": "Error rate crosses threshold",
+    "source": "Monitoring",
+    "severity": "CRITICAL"
+  },
+  {
+    "time": "2025-12-01T10:03:00Z",
+    "event": "On-call paged",
+    "source": "PagerDuty",
+    "severity": "INFO"
+  },
+  {
+    "time": "2025-12-01T10:04:00Z",
+    "event": "On-call acknowledges alert",
+    "source": "PagerDuty",
+    "severity": "INFO"
+  },
+  {
+    "time": "2025-12-01T10:10:00Z",
+    "event": "Mitigation: roll back deployment",
+    "source": "Engineer",
+    "severity": "INFO"
+  }
+]
