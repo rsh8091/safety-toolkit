@@ -53,7 +53,7 @@ def count_severities(lines: Iterable[str]) -> Counter:
 
 def find_unsafe_patterns(lines: Iterable[str]) -> List[Tuple[int, str]]:
     """Look for very simple "unsafe" patterns in log lines."""
-    patterns = re.compile(r"(password|secret|token|api_key)", re.IGNORECASE)
+    patterns = re.compile(r"(password|secret|token|api_key|apikey)", re.IGNORECASE)
     results: List[Tuple[int, str]] = []
     for idx, line in enumerate(lines, start=1):
         if patterns.search(line):
